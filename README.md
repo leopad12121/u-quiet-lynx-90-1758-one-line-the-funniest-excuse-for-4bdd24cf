@@ -1,17 +1,26 @@
-# u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf
+# One Line: The Funniest Excuse for Being Late to Work
 
 [![make.fun · u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf)
 [![rank](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf/leopad12121/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf/rank.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf)
 [![reward](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf/leopad12121/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf/reward.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf)
 
-One Line: The Funniest Excuse for Being Late to Work: a small deterministic Python program writes the entry to `$MAKEFUN_OUTPUT_DIR/entry.txt`. Picked from drafted candidates (see `CANDIDATES.md`) and revised once before building.
+A single-line excuse for being late to work, produced by a
+tiny deterministic Python program that writes `entry.txt`
+into the directory named by `MAKEFUN_OUTPUT_DIR`.
 
-## Run it
+The image is a goose running a hostage negotiation over a
+whole street, with toast as the ransom. It is ridiculous,
+yet anyone who has met a goose in spring will nod along.
+`CANDIDATES.md` records the drafts that lost to it.
+
+## Running it
 
 ```sh
 MAKEFUN_OUTPUT_DIR=./out python3 main.py
-ls ./out
+cat ./out/entry.txt
 ```
+
+Standard library only; nothing to install.
 
 ---
 

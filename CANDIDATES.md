@@ -1,16 +1,27 @@
-# Candidates — One Line: The Funniest Excuse for Being Late to Work
+# Candidates — Funniest Excuse for Being Late to Work
 
-Gate: single line late excuse, ridiculous yet believable, sayable to a manager, 1-140 chars. Closes 2026-12-20T00:05Z (Dec 20 08:05 CST).
+Brief: one line, ridiculous yet believable, something a
+person could actually say to a manager, 140 characters max.
 
-1. A goose held my street hostage, and negotiations required all of my toast. (74)
-2. My elevator stopped at every floor to collect witnesses. (56)
-3. I followed a shortcut my cousin swore by in 2019. (49)
-4. My keys were in the fridge, next to my dignity, both chilled. (61)
-5. A toddler escaped in a laundry basket and I became the parade. (62)
-6. My umbrella opened indoors and we both needed a moment. (55)
+Drafts and why each did or did not survive:
 
-Winner: #1 — fresh image, negotiation logic, toast as ransom; add the on-my-way landing.
+- A goose holding the street hostage while negotiations
+  demanded every slice of toast in the house.
+- An elevator stopping at every floor to collect witnesses:
+  dry and funny, but the delay feels self-inflicted.
+- Following a shortcut a cousin swore by back in 2019:
+  relatable, though the joke ends before it escalates.
+- Keys found in the fridge beside the author's dignity,
+  both thoroughly chilled: a good image, no clock pressure.
+- A toddler escaping in a laundry basket and turning the
+  author into a parade: vivid, hard to say with a straight
+  face to a manager.
+- An umbrella opening indoors, after which both parties
+  needed a moment: gentle, and over too quickly.
 
-Revision: Closed with arrival so it reads as a message a manager actually receives.
+Winner: the goose. The negotiation logic gives the delay a
+cause, the toast works as a ransom anyone can picture, and
+geese carry a reputation that sells the story.
 
-Final: A goose held my street hostage and negotiations required all of my toast. Walking in now. (89 chars, cap 140)
+Revision pass: an arrival clause was appended so the line
+ends with the sender walking in, not still negotiating.
